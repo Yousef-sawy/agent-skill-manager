@@ -199,7 +199,7 @@ prisma7.config.ts     Prisma settings
 
 Vercel runs the `vercel-build` script, which updates the database tables and then builds the app. The database must be connected before the first deploy, because the build reads the public gallery.
 
-Preview deployments run migrations too, so give them their own database if you use them.
+Preview deployments run migrations too. When connecting Neon, tick **Preview** under "Create database branch for deployment" so they use a copy instead of the live data.
 
 ## Troubleshooting
 
