@@ -4,6 +4,8 @@ A web app for writing, organising and sharing **skills** for AI agents. A skill 
 
 Built with Next.js 16, React 19, PostgreSQL, Prisma 7, Tailwind CSS and daisyUI.
 
+**[Try the live app](https://agent-skill-manager-mauve.vercel.app)**
+
 | Dark theme | Light theme |
 | --- | --- |
 | ![Home page in the dark theme](docs/home-dark.jpg) | ![Home page in the light theme](docs/home-light.jpg) |
