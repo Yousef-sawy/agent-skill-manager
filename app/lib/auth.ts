@@ -15,7 +15,8 @@ const expiryHours = Number(process.env.AUTH_TOKEN_EXPIRY_HOURS) || 24;
 
 export type SessionUser = { id: number; name: string; email: string };
 
-function getSecret() {
+// Throws if the app can't sign login cookies
+export function getSecret() {
   const secret = process.env.AUTH_SECRET;
   if (!secret || secret.length < 32) {
     throw new Error("AUTH_SECRET must be set to at least 32 characters");

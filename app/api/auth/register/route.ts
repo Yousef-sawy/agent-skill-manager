@@ -2,7 +2,12 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/app/lib/prisma";
-import { generateToken, hashPassword, setAuthCookie } from "@/app/lib/auth";
+import {
+  generateToken,
+  getSecret,
+  hashPassword,
+  setAuthCookie,
+} from "@/app/lib/auth";
 
 export async function POST(request: NextRequest) {
   const body = await request.json().catch(() => null);
@@ -24,6 +29,9 @@ export async function POST(request: NextRequest) {
       { status: 400 },
     );
   }
+
+  // Fail before creating the account, not after
+  getSecret();
 
   try {
     const user = await prisma.user.create({
