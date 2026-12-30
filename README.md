@@ -36,8 +36,8 @@ You need [Node.js 22 or newer](https://nodejs.org) and [Docker Desktop](https://
 **1. Get the code and install packages**
 
 ```bash
-git clone <this repository's URL>
-cd <the folder it created>
+git clone https://github.com/Yousef-sawy/agent-skill-manager.git
+cd agent-skill-manager
 npm install
 ```
 
